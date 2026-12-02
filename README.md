@@ -17,7 +17,7 @@ Ne jamais publier le programme privé, les sauvegardes personnelles, les identif
 - Fuel : guide nutritionnel sans journal, besoins estimés et ajustables selon activité, recettes par portion, favoris, meal prep et conseils football. Les quantités de recettes et besoins sont approximatifs et à ajuster. Le poids de référence se modifie dans Réglages.
 - La version statique n'a pas de synchronisation automatique ni de stockage cloud. Polar AccessLink nécessite un backend sécurisé avec OAuth, secrets uniquement côté serveur, consentement, stockage protégé et gestion des tokens. Ne jamais intégrer les secrets dans les fichiers frontaux. Documentation : https://www.polar.com/accesslink-api/ ; Strava : https://developers.strava.com/ .
 - Pour lancer localement les fichiers source avec Python installé : `python -m http.server 8000` dans ce dossier, puis `http://localhost:8000`. Ou utiliser la version autonome privée fournie séparément et ouvrir index.html. Les navigateurs peuvent traiter différemment le stockage `file://`. Pour transférer les données vers GitHub Pages, exporter avant de changer d'adresse puis restaurer sur le site hébergé.
-- Le service worker utilise un cache versionné ; incrémenter `CACHE` dans `sw.js` lors des modifications de production.
+- Le service worker utilise un cache versionné ; incrémenter la version dans `cacheName` dans `sw.js` lors des modifications de production.
 
 ## Références
 ACSM 2026 : https://pubmed.ncbi.nlm.nih.gov/41843416/ ; UEFA nutrition football : https://doi.org/10.1136/bjsports-2019-101961 ; ISSN protéines : https://doi.org/10.1186/s12970-017-0177-8 ; créatine : https://doi.org/10.1186/s12970-017-0173-z . Fiches techniques du matériel : liens dans Train > Réglages.
