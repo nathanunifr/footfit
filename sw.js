@@ -1,9 +1,9 @@
 const scope = self.registration.scope;
 const prefix = 'footfit:' + scope + ':';
-const cacheName = prefix + '2';
+const cacheName = prefix + '3';
 const files = [
   './', './index.html', './nutrition.html', './style.css', './training-data.js',
-  './fitness.js', './nutrition.js', './pwa.js', './fitness.webmanifest',
+  './media.js','./planning.js','./kitchen.js','./exercises.js', './fitness.js', './nutrition.js', './pwa.js', './fitness.webmanifest',
   './nutrition.webmanifest', './fitness-192.png', './fitness-512.png',
   './nutrition-192.png', './nutrition-512.png'
 ];
@@ -39,7 +39,7 @@ self.addEventListener('fetch', event => {
   event.respondWith((async () => {
     let response;
     try {
-      response = await fetch(request);
+      response = await fetch(request, {cache: 'no-cache'});
     } catch {
       const cached = await caches.match(url.href, {cacheName}).catch(() => undefined);
       return cached || Response.error();
